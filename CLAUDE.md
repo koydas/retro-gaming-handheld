@@ -84,3 +84,5 @@ Do all four steps, in order, for every actionable comment. Do not fix silently w
 
 - Code, filenames, documentation, and all GitHub comments/PR replies: **English**
 - Conversation with the user: **English**
+
+@AGENTS.md
